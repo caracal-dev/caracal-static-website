@@ -31,6 +31,16 @@ stage_amdintel_qcow2_url = "https://downloads.caracal-os.org/caracal-stage-lates
 stage_amdintel_qcow2_title = "AMD / Intel stage VM disk image (qcow2)"
 stage_amdintel_qcow2_description = "Pre-release VM disk image for testing upcoming changes in a virtual machine."
 
+# Gnome (Beta) images
+gnome_url = "https://downloads.caracal-os.org/caracal-gnome-latest-amd64.iso"
+gnome_checksum_url = "https://downloads.caracal-os.org/caracal-gnome-latest-amd64.iso-CHECKSUM"
+gnome_title = "Gnome (Beta) installer image"
+gnome_description = "Beta installer image with the Gnome desktop. Test the upcoming Gnome edition before it reaches stable."
+gnome_qcow2_url = "https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2"
+gnome_qcow2_checksum_url = "https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2.sha256sum"
+gnome_qcow2_title = "Gnome (Beta) VM disk image (qcow2)"
+gnome_qcow2_description = "Beta Gnome desktop VM disk image for testing the upcoming Gnome edition in a virtual machine."
+
 [[features]]
 eyebrow = "Ready on day one"
 title = "Plug in and record. No configuration rabbit holes."

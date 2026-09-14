@@ -49,30 +49,24 @@ document.querySelectorAll(".site-header").forEach((header) => {
 });
 
 document.querySelectorAll("[data-download-selector]").forEach((selector) => {
-  const buttons = selector.querySelectorAll("[data-image-choice]");
+  const select = selector.querySelector("[data-image-choice-select]");
   const title = selector.querySelector("[data-download-title-output]");
   const description = selector.querySelector("[data-download-description-output]");
   const link = selector.querySelector("[data-download-link]");
   const checksumLink = selector.querySelector("[data-download-checksum-link]");
   const unavailable = selector.querySelector("[data-download-unavailable]");
 
-  if (!buttons.length || !title || !description || !link || !checksumLink || !unavailable) {
+  if (!select || !title || !description || !link || !checksumLink || !unavailable) {
     return;
   }
 
-  const setChoice = (button) => {
-    const available = button.dataset.downloadAvailable === "true";
-    const downloadTitle = button.dataset.downloadTitle || "";
-    const downloadDescription = button.dataset.downloadDescription || "";
-    const downloadUrl = button.dataset.downloadUrl || "";
-    const checksumUrl = button.dataset.downloadChecksumUrl || "";
-    const downloadLabel = button.dataset.downloadLabel || "Download ISO";
-
-    buttons.forEach((item) => {
-      const isActive = item === button;
-      item.classList.toggle("is-active", isActive);
-      item.setAttribute("aria-pressed", isActive ? "true" : "false");
-    });
+  const setChoice = (option) => {
+    const available = option.dataset.downloadAvailable === "true";
+    const downloadTitle = option.dataset.downloadTitle || "";
+    const downloadDescription = option.dataset.downloadDescription || "";
+    const downloadUrl = option.dataset.downloadUrl || "";
+    const checksumUrl = option.dataset.downloadChecksumUrl || "";
+    const downloadLabel = option.dataset.downloadLabel || "Download ISO";
 
     title.textContent = downloadTitle;
     description.textContent = downloadDescription;
@@ -98,11 +92,11 @@ document.querySelectorAll("[data-download-selector]").forEach((selector) => {
     }
   };
 
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => setChoice(button));
+  select.addEventListener("change", () => {
+    setChoice(select.options[select.selectedIndex]);
   });
 
-  setChoice(buttons[0]);
+  setChoice(select.options[select.selectedIndex] || select.options[0]);
 });
 
 document.querySelectorAll("[data-contact-user][data-contact-domain][data-contact-tld]").forEach((target) => {

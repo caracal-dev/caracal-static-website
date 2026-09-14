@@ -688,35 +688,37 @@ code {
   margin-top: 0.9rem;
 }
 
-.image-choice-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+.download-select-field {
+  display: grid;
+  gap: 0.5rem;
 }
 
-.image-choice {
+.download-select-label {
+  color: var(--text-soft);
+  font-weight: 700;
+}
+
+.download-select {
   appearance: none;
+  width: 100%;
   min-height: 3rem;
-  padding: 0.8rem 1.15rem;
+  padding: 0.8rem 2.75rem 0.8rem 1.15rem;
   border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.03);
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23bdb5d1' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1rem;
   color: var(--text);
   cursor: pointer;
   font: inherit;
-  font-weight: 700;
-  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+  transition: border-color 160ms ease, background-color 160ms ease;
 }
 
-.image-choice:hover,
-.image-choice:focus-visible {
-  transform: translateY(-1px);
+.download-select:hover,
+.download-select:focus-visible {
   border-color: var(--kanagawa-blue);
-}
-
-.image-choice.is-active {
-  border-color: rgba(246, 193, 119, 0.55);
-  background: linear-gradient(135deg, rgba(246, 193, 119, 0.18), rgba(196, 167, 231, 0.16));
 }
 
 .download-output {

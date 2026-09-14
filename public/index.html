@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-us">
 <head>
-	<meta name="generator" content="Hugo 0.163.3">
+	<meta name="generator" content="Hugo 0.165.0">
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -129,10 +129,10 @@
 ]
 </script>
 
-      <link rel="stylesheet" href="/css/main.min.efb8c390ae690e0f4c20c0c7951bbe22528d363300f513f1fd3ca5bf576e4dee.css" integrity="sha256-77jDkK5pDg9MIMDHlRu&#43;IlKNNjMA9RPx/Tylv1duTe4=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.97c185edecef1ff96f6989c16a12fe0d04aedbdb12fdde8918b6090f66431d58.css" integrity="sha256-l8GF7ezvH/lvaYnBahL&#43;DQSu29sS/d6JGLYJD2ZDHVg=" crossorigin="anonymous">
 
 
-      <script src="/js/main.min.2b6e2c77270ba74f2bc69f2316c345f85a70a9fee8b701e14e1cbc752a17cff6.js" integrity="sha256-K24sdycLp08rxp8jFsNF&#43;Fpwqf7otwHhThy8dSoXz/Y=" crossorigin="anonymous" defer></script>
+      <script src="/js/main.min.4fb68ff0879fdebb1babb122d74aa3c0c76d1a7fcacac6e1993455694e6dbbda.js" integrity="sha256-T7aP8Ief3rsbq7Ei10qjwMdtGn/KysbhmTRVaU5tu9o=" crossorigin="anonymous" defer></script>
 
 
 </head>
@@ -526,60 +526,71 @@
       </div>
 
       <div class="download-selector-panel">
-        <div class="image-choice-group" role="group" aria-label="Choose graphics hardware">
-          <button
-            class="image-choice is-active"
-            type="button"
-            aria-pressed="true"
-            data-image-choice
-            data-download-available="true"
-            data-download-title="AMD / Intel installer image"
-            data-download-description="Use this ISO on systems with AMD or Intel graphics."
-            data-download-url="https://downloads.caracal-os.org/caracal-latest-amd64.iso"
-            data-download-checksum-url="https://downloads.caracal-os.org/caracal-latest-amd64.iso-CHECKSUM"
-            data-download-label="Download AMD / Intel ISO">
-            AMD / Intel
-          </button>
-          <button
-            class="image-choice"
-            type="button"
-            aria-pressed="false"
-            data-image-choice
-            data-download-available="true"
-            data-download-title="NVIDIA installer image"
-            data-download-description="Use this ISO on systems with NVIDIA graphics."
-            data-download-url="https://downloads.caracal-os.org/caracal-nvidia-latest-amd64.iso"
-            data-download-checksum-url="https://downloads.caracal-os.org/caracal-nvidia-latest-amd64.iso-CHECKSUM"
-            data-download-label="Download NVIDIA ISO">
-            NVIDIA
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="AMD / Intel stage installer image"
-            data-download-description="Pre-release stage ISO for AMD or Intel systems. Test upcoming changes before they reach stable."
-            data-download-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso"
-            data-download-checksum-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso-CHECKSUM"
-            data-download-label="Download stage ISO">
-            Stage ISO
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="AMD / Intel VM disk image (qcow2)"
-            data-download-description="Pre-built VM disk image for AMD or Intel systems. Boot it directly in a virtual machine."
-            data-download-url="https://downloads.caracal-os.org/caracal-latest-amd64.qcow2"
-            data-download-checksum-url=""
-            data-download-label="Download VM image (qcow2)">
-            VM (qcow2)
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="AMD / Intel stage VM disk image (qcow2)"
-            data-download-description="Pre-release VM disk image for testing upcoming changes in a virtual machine."
-            data-download-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.qcow2"
-            data-download-checksum-url=""
-            data-download-label="Download stage VM image">
-            Stage VM
-          </button>
+        <div class="download-select-field">
+          <label class="download-select-label" for="image-choice">Choose your image</label>
+          <select class="download-select" id="image-choice" data-image-choice-select>
+            <optgroup label="Installer images">
+              <option
+                value="amdintel"
+                data-download-available="true"
+                data-download-title="AMD / Intel installer image"
+                data-download-description="Use this ISO on systems with AMD or Intel graphics."
+                data-download-url="https://downloads.caracal-os.org/caracal-latest-amd64.iso"
+                data-download-checksum-url="https://downloads.caracal-os.org/caracal-latest-amd64.iso-CHECKSUM"
+                data-download-label="Download AMD / Intel ISO"
+                selected>AMD / Intel</option>
+              <option
+                value="nvidia"
+                data-download-available="true"
+                data-download-title="NVIDIA installer image"
+                data-download-description="Use this ISO on systems with NVIDIA graphics."
+                data-download-url="https://downloads.caracal-os.org/caracal-nvidia-latest-amd64.iso"
+                data-download-checksum-url="https://downloads.caracal-os.org/caracal-nvidia-latest-amd64.iso-CHECKSUM"
+                data-download-label="Download NVIDIA ISO">NVIDIA</option>
+              <option
+                value="stage"
+                data-download-available="true"
+                data-download-title="AMD / Intel stage installer image"
+                data-download-description="Pre-release stage ISO for AMD or Intel systems. Test upcoming changes before they reach stable."
+                data-download-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso"
+                data-download-checksum-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso-CHECKSUM"
+                data-download-label="Download stage ISO">Stage ISO</option>
+              <option
+                value="gnome"
+                data-download-available="true"
+                data-download-title="Gnome (Beta) installer image"
+                data-download-description="Beta installer image with the Gnome desktop. Test the upcoming Gnome edition before it reaches stable."
+                data-download-url="https://downloads.caracal-os.org/caracal-gnome-latest-amd64.iso"
+                data-download-checksum-url="https://downloads.caracal-os.org/caracal-gnome-latest-amd64.iso-CHECKSUM"
+                data-download-label="Download Gnome (Beta) ISO">Gnome (Beta)</option>
+            </optgroup>
+            <optgroup label="VM disk images">
+              <option
+                value="vm"
+                data-download-available="true"
+                data-download-title="AMD / Intel VM disk image (qcow2)"
+                data-download-description="Pre-built VM disk image for AMD or Intel systems. Boot it directly in a virtual machine."
+                data-download-url="https://downloads.caracal-os.org/caracal-latest-amd64.qcow2"
+                data-download-checksum-url=""
+                data-download-label="Download VM image (qcow2)">VM (qcow2)</option>
+              <option
+                value="stage-vm"
+                data-download-available="true"
+                data-download-title="AMD / Intel stage VM disk image (qcow2)"
+                data-download-description="Pre-release VM disk image for testing upcoming changes in a virtual machine."
+                data-download-url="https://downloads.caracal-os.org/caracal-stage-latest-amd64.qcow2"
+                data-download-checksum-url=""
+                data-download-label="Download stage VM image">Stage VM</option>
+              <option
+                value="gnome-vm"
+                data-download-available="true"
+                data-download-title="Gnome (Beta) VM disk image (qcow2)"
+                data-download-description="Beta Gnome desktop VM disk image for testing the upcoming Gnome edition in a virtual machine."
+                data-download-url="https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2"
+                data-download-checksum-url="https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2.sha256sum"
+                data-download-label="Download Gnome (Beta) VM image">Gnome (Beta) VM</option>
+            </optgroup>
+          </select>
         </div>
 
         <div class="download-output">
@@ -642,6 +653,7 @@
       <p>Download the ISO and the matching checksum into the same folder, then run the command for your image.</p>
       <code>sha256sum -c caracal-latest-amd64.iso-CHECKSUM</code>
       <code>sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM</code>
+      <code>sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM</code>
       <p>If switching with `rpm-ostree rebase` instead of using the ISO, verify the container image with Cosign.</p>
       <code>cosign verify --key cosign.pub ghcr.io/caracal-dev/caracal:latest</code>
     </div>

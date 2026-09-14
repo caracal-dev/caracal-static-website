@@ -25,39 +25,41 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Carla]] | Host / Patchbay | Yes | 🔵 Native | Yes | N/A | Included by default and useful as both a host and compatibility troubleshooting tool. |
 | [[FL Studio]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Often reported as possible under Wine, but plugin bridging, ASIO routing, and updates can be fragile. |
 | [[Ableton Live]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Possible to get it running under Wine/yabridge, but it should be treated as experimental until tested on Caracal directly. |
-| [[Studio One]] | DAW | No | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
+| [[Studio One]] | DAW | Yes | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
 | [[Cubase]] | DAW | No | 🔴 No | No | [[Ardour]] | Steinberg tooling and copy protection make it a bad fit for Linux Wine-based setups. |
 | [[Pro Tools]] | DAW | No | 🔴 No | No | [[Ardour]] | iLok and driver expectations make this effectively unsupported on Caracal. |
-| [[FabFilter Pro-Q 3]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
-| [[FabFilter Pro-L 2]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
-| [[FabFilter Saturn 2]] | Plugin | No | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
-| [[Xfer Serum]] | Instrument | No | 🟡 Partial | No | [[Surge XT]] | Frequently attempted on Linux, but GPU/UI behavior and installer flow can vary. |
-| [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Surge XT]] | Native Linux builds exist, but Caracal does not yet ship it in the image or provide an integrated installer flow for it. |
+| [[FabFilter Pro-Q 3]] | Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
+| [[FabFilter Pro-L 2]] | Plugin | Yes | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
+| [[FabFilter Saturn 2]] | Plugin | Yes | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
+| [[Xfer Serum]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Works perfectly on Caracal. |
+| [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]], [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
-| [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
-| [[Addictive Drums 2]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Possible in some Wine setups, but not something Caracal should promise yet. |
-| [[EZdrummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Similar caveats to Superior Drummer, with content-management overhead. |
-| [[Valhalla VintageVerb]] | Plugin | No | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
-| [[Valhalla Delay]] | Plugin | No | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
-| [[iZotope Ozone]] | Plugin | Yes | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and iLok authorization make the Ozone suite a poor Linux target. |
-| [[iZotope RX]] | Plugin / Suite | Yes | 🔴 No | No | [[Tenacity]] | RX standalone, plugin flows, and iLok authorization are not a realistic Caracal target at the moment. |
-| [[Native Instruments Massive]] | Instrument | No | 🟡 Partial | No | [[Surge XT]] | Older NI plugins can be more realistic than Kontakt, but Native Access remains a limitation. |
+| [[Superior Drummer 3]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | The Toontrack installation manager app is 32-bit and says appears as though installation fails, but in reality it installs correctly. Superior Drummer can then be installed from the Toontrack manager app and runs flawlessly. |
+| [[Addictive Drums 2]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | Works perfectly on Caracal. |
+| [[EZdrummer 3]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | The Toontrack installation manager app is 32-bit and says appears as though installation fails, but in reality it installs correctly. EZDrummer can then be installed from the Toontrack manager app and runs flawlessly. |
+| [[Addictive Keys]] | Instrument | Yes | 🟢 Works | No | [[LostAndFoundPiano]] | Works perfectly on Caracal. |
+| [[Valhalla VintageVerb]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
+| [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
+| [[iZotope Ozone]] | Plugin | Yes | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and UI acceleration make the Ozone suite a poor Linux target. |
+| [[iZotope RX]] | Plugin / Suite | Yes | 🔴 No | No | [[Tenacity]] | RX standalone and plugin flows are not a realistic Caracal target at the moment. |
+| [[Native Instruments Massive]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[Native Instruments Reaktor]] | Instrument | No | 🔴 No | No | [[VCV Rack]] | Activation and runtime complexity make it a weak Wine candidate. |
 | [[Omnisphere]] | Instrument | No | 🔴 No | No | [[Surge XT]] | Large libraries and authorization complexity make this an unrealistic Caracal target. |
 | [[Keyscape]] | Instrument | No | 🔴 No | No | [[LostAndFoundPiano]] | Same general Spectrasonics constraints as Omnisphere. |
 | [[Spitfire LABS]] | Instrument | No | 🟡 Partial | No | [[Decent Sampler]] | Possible in some setups, but library delivery and account tooling are the risk areas. |
 | [[Helix Native]] | Plugin | No | 🟡 Partial | No | [[Guitarix]] | Usable in theory with Wine/yabridge, but licensing and UI testing need direct confirmation. |
 | [[Neural DSP Plugins]] | Plugin | No | 🟡 Partial | No | [[AIDA-X]] | Possible but plugin-specific authorization behavior varies enough that they should remain provisional here. |
-| [[Melodyne]] | Plugin | No | 🔴 No | No | [[Tenacity]] | Deep DAW integration and licensing friction make this a poor Linux recommendation. |
-| [[Waves Plugins]] | Plugin Suite | No | 🔴 No | No | [[LSP Plugins]] | Waves Central is the main blocker; may work but not a practical target for a curated Caracal workflow. |
-| [[OTT (Xfer)]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | Small, simple effects like OTT are usually much more realistic than complex suites. |
+| [[Melodyne]] | Plugin | Yes | 🟡 Partial | No | [[Tenacity]] | Works within Studio One but not outside of that. |
+| [[Waves Plugins]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]] | Waves Central is the main blocker; may work but not a practical target for a curated Caracal workflow. |
+| [[OTT (Xfer)]] | Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Small, simple effects like OTT are usually much more realistic than complex suites. |
 | [[SPAN]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Utility plugins tend to be among the safest Windows-plugin bridge candidates. |
 | [[STL Tones Emissary]] | Amp Plugin | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Confirmed working as a Windows VST on Caracal. |
 | [[STL Tones NadIR]] | Cabinet / IR Plugin | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Confirmed working as a Windows VST on Caracal. |
+| [[STL Tones Paid Apps]] | Amp Plugins | Yes | 🔴 No | No | [[Guitarix]], [[AIDA-X]] | Registration creates an issue. |
 | [[Cherry Audio Stardust Tape Echo]] | Delay Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
 | [[Cherry Audio Surrealistic MG Plus 1]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[Softube Suite]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]] | Recent testing could not get the suite working. |
-| [[Nembrini Suite]] | Amp / Effects Suite | Yes | 🔴 No | No | [[Guitarix]], [[AIDA-X]] | Recent testing could not get the suite working. |
+| [[Nembrini Suite]] | Amp / Effects Suite | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Recent testing confirms Nembrini is working with latest WINE updates. |
 | [[iZotope Products]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]], [[Tenacity]] | Recent testing found iLok authorization to be the blocker. |
 | [[Brainworx Oberhausen]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[MNTRA2]] | Instrument | Yes | 🔴 No | No | [[Surge XT]], [[Decent Sampler]] | Packs can install and the instrument may be recoverable with more effort, but recent testing could not get it working. |
@@ -71,7 +73,9 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Denise Noize Retro]] | Noise / Lo-Fi Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Confirmed working as a Windows VST on Caracal. |
 | [[DJ Swivel Spread]] | Stereo Plugin | Yes | 🟡 Partial | No | [[LSP Plugins]] | The plugin appears to run, but account authorization still needs a working path. |
 | [[Soundspot Oracle]] | Reverb Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
-| [[Audiority Polycomp]] | Dynamics Plugin | Yes | 🟡 Partial | No | [[LSP Plugins]] | Audio signal works, but the GUI was unresponsive in recent testing. |
+| [[Audiority Polycomp]] | Dynamics Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Works perfectly on Caracal OS. |
+| [[Mercuriall Ampbox]] | Amp Sim | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Works perfectly on Caracal OS. |
+| [[Guitar Rig 6]] | Amp Sim | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Works perfectly on Caracal OS. |
 
 ## Suggested Next Pages
 

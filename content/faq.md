@@ -75,7 +75,7 @@ PipeWire is the main audio system on modern Linux. JACK is an older professional
 
 ## Is there an ISO I can just download and install?
 
-Yes. Caracal has early access installer images for AMD / Intel and NVIDIA systems, and you can download the matching ISO from the homepage. Stage images (pre-release) are also available for testing.
+Yes. Caracal has early access installer images for AMD / Intel and NVIDIA systems, and you can download the matching ISO from the homepage. Stage images (pre-release) are also available for testing, along with a beta image with the Gnome desktop.
 
 If you're already on a compatible Fedora Atomic desktop, the in-place switch path is still fully supported:
 
@@ -90,6 +90,7 @@ Yes. Pre-built VM images save you the setup:
 - **Latest release (qcow2):** [caracal-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-latest-amd64.qcow2)
 - **Stage/pre-release (ISO):** [caracal-stage-latest-amd64.iso](https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso)
 - **Stage/pre-release (qcow2):** [caracal-stage-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-stage-latest-amd64.qcow2)
+- **Gnome (Beta) (qcow2):** [caracal-gnome-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2)
 
 Alternatively, install Fedora Kinoite in a VM and switch it to Caracal with the same `bootc switch` command you'd use on real hardware.
 
@@ -166,6 +167,10 @@ sha256sum -c caracal-latest-amd64.iso-CHECKSUM
 
 ```bash
 sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM
+```
+
+```bash
+sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM
 ```
 
 If the checksum matches, your ISO download is intact.

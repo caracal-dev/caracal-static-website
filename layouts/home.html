@@ -166,60 +166,71 @@
       </div>
 
       <div class="download-selector-panel">
-        <div class="image-choice-group" role="group" aria-label="Choose graphics hardware">
-          <button
-            class="image-choice is-active"
-            type="button"
-            aria-pressed="true"
-            data-image-choice
-            data-download-available="true"
-            data-download-title="{{ $downloads.amdintel_title }}"
-            data-download-description="{{ $downloads.amdintel_description }}"
-            data-download-url="{{ $downloads.amdintel_url }}"
-            data-download-checksum-url="{{ $downloads.amdintel_checksum_url }}"
-            data-download-label="Download AMD / Intel ISO">
-            AMD / Intel
-          </button>
-          <button
-            class="image-choice"
-            type="button"
-            aria-pressed="false"
-            data-image-choice
-            data-download-available="true"
-            data-download-title="{{ $downloads.nvidia_title }}"
-            data-download-description="{{ $downloads.nvidia_description }}"
-            data-download-url="{{ $downloads.nvidia_url }}"
-            data-download-checksum-url="{{ $downloads.nvidia_checksum_url }}"
-            data-download-label="Download NVIDIA ISO">
-            NVIDIA
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="{{ $downloads.stage_amdintel_title }}"
-            data-download-description="{{ $downloads.stage_amdintel_description }}"
-            data-download-url="{{ $downloads.stage_amdintel_url }}"
-            data-download-checksum-url="{{ $downloads.stage_amdintel_checksum_url }}"
-            data-download-label="Download stage ISO">
-            Stage ISO
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="{{ $downloads.amdintel_qcow2_title }}"
-            data-download-description="{{ $downloads.amdintel_qcow2_description }}"
-            data-download-url="{{ $downloads.amdintel_qcow2_url }}"
-            data-download-checksum-url=""
-            data-download-label="Download VM image (qcow2)">
-            VM (qcow2)
-          </button>
-          <button class="image-choice" type="button" aria-pressed="false" data-image-choice
-            data-download-available="true"
-            data-download-title="{{ $downloads.stage_amdintel_qcow2_title }}"
-            data-download-description="{{ $downloads.stage_amdintel_qcow2_description }}"
-            data-download-url="{{ $downloads.stage_amdintel_qcow2_url }}"
-            data-download-checksum-url=""
-            data-download-label="Download stage VM image">
-            Stage VM
-          </button>
+        <div class="download-select-field">
+          <label class="download-select-label" for="image-choice">Choose your image</label>
+          <select class="download-select" id="image-choice" data-image-choice-select>
+            <optgroup label="Installer images">
+              <option
+                value="amdintel"
+                data-download-available="true"
+                data-download-title="{{ $downloads.amdintel_title }}"
+                data-download-description="{{ $downloads.amdintel_description }}"
+                data-download-url="{{ $downloads.amdintel_url }}"
+                data-download-checksum-url="{{ $downloads.amdintel_checksum_url }}"
+                data-download-label="Download AMD / Intel ISO"
+                selected>AMD / Intel</option>
+              <option
+                value="nvidia"
+                data-download-available="true"
+                data-download-title="{{ $downloads.nvidia_title }}"
+                data-download-description="{{ $downloads.nvidia_description }}"
+                data-download-url="{{ $downloads.nvidia_url }}"
+                data-download-checksum-url="{{ $downloads.nvidia_checksum_url }}"
+                data-download-label="Download NVIDIA ISO">NVIDIA</option>
+              <option
+                value="stage"
+                data-download-available="true"
+                data-download-title="{{ $downloads.stage_amdintel_title }}"
+                data-download-description="{{ $downloads.stage_amdintel_description }}"
+                data-download-url="{{ $downloads.stage_amdintel_url }}"
+                data-download-checksum-url="{{ $downloads.stage_amdintel_checksum_url }}"
+                data-download-label="Download stage ISO">Stage ISO</option>
+              <option
+                value="gnome"
+                data-download-available="true"
+                data-download-title="{{ $downloads.gnome_title }}"
+                data-download-description="{{ $downloads.gnome_description }}"
+                data-download-url="{{ $downloads.gnome_url }}"
+                data-download-checksum-url="{{ $downloads.gnome_checksum_url }}"
+                data-download-label="Download Gnome (Beta) ISO">Gnome (Beta)</option>
+            </optgroup>
+            <optgroup label="VM disk images">
+              <option
+                value="vm"
+                data-download-available="true"
+                data-download-title="{{ $downloads.amdintel_qcow2_title }}"
+                data-download-description="{{ $downloads.amdintel_qcow2_description }}"
+                data-download-url="{{ $downloads.amdintel_qcow2_url }}"
+                data-download-checksum-url=""
+                data-download-label="Download VM image (qcow2)">VM (qcow2)</option>
+              <option
+                value="stage-vm"
+                data-download-available="true"
+                data-download-title="{{ $downloads.stage_amdintel_qcow2_title }}"
+                data-download-description="{{ $downloads.stage_amdintel_qcow2_description }}"
+                data-download-url="{{ $downloads.stage_amdintel_qcow2_url }}"
+                data-download-checksum-url=""
+                data-download-label="Download stage VM image">Stage VM</option>
+              <option
+                value="gnome-vm"
+                data-download-available="true"
+                data-download-title="{{ $downloads.gnome_qcow2_title }}"
+                data-download-description="{{ $downloads.gnome_qcow2_description }}"
+                data-download-url="{{ $downloads.gnome_qcow2_url }}"
+                data-download-checksum-url="{{ $downloads.gnome_qcow2_checksum_url }}"
+                data-download-label="Download Gnome (Beta) VM image">Gnome (Beta) VM</option>
+            </optgroup>
+          </select>
         </div>
 
         <div class="download-output">
@@ -268,6 +279,7 @@
       <p>Download the ISO and the matching checksum into the same folder, then run the command for your image.</p>
       <code>sha256sum -c caracal-latest-amd64.iso-CHECKSUM</code>
       <code>sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM</code>
+      <code>sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM</code>
       <p>If switching with `rpm-ostree rebase` instead of using the ISO, verify the container image with Cosign.</p>
       <code>cosign verify --key cosign.pub ghcr.io/caracal-dev/caracal:latest</code>
     </div>

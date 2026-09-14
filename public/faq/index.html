@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-us">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -37,7 +37,7 @@
 <meta name="google-site-verification" content="Dov6Z_o2iGZOfGGHklA9dyHjLc8AmXP5pYkzB4mmDj0">
 <meta name="theme-color" content="#0b0f19">
 <meta name="application-name" content="Caracal OS">
-<link rel="canonical" href="http://localhost:1313/faq/">
+<link rel="canonical" href="https://caracal-os.org/faq/">
 <link rel="icon" href="/assets/images/logos/icon-grey.svg" type="image/svg+xml">
 <link rel="me" href="https://mastodon.social/@caracal_os">
 
@@ -46,8 +46,8 @@
 <meta property="og:title" content="Caracal FAQ | Caracal OS">
 <meta property="og:description" content="Common questions about Caracal — what it is, whether your existing plugins and DAWs will work, and how to get started.">
 <meta property="og:type" content="article">
-<meta property="og:url" content="http://localhost:1313/faq/">
-<meta property="og:image" content="http://localhost:1313/assets/images/backdrops/caracal-sunset.png">
+<meta property="og:url" content="https://caracal-os.org/faq/">
+<meta property="og:image" content="https://caracal-os.org/assets/images/backdrops/caracal-sunset.png">
 <meta property="og:image:width" content="1216">
 <meta property="og:image:height" content="832">
 <meta property="og:image:alt" content="Caracal at sunset">
@@ -62,7 +62,7 @@
 <meta name="twitter:creator" content="@caracal_os">
 <meta name="twitter:title" content="Caracal FAQ | Caracal OS">
 <meta name="twitter:description" content="Common questions about Caracal — what it is, whether your existing plugins and DAWs will work, and how to get started.">
-<meta name="twitter:image" content="http://localhost:1313/assets/images/backdrops/caracal-sunset.png">
+<meta name="twitter:image" content="https://caracal-os.org/assets/images/backdrops/caracal-sunset.png">
 <meta name="twitter:image:alt" content="Caracal at sunset">
 
 <script type="application/ld+json">
@@ -71,11 +71,11 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "description": "Common questions about Caracal — what it is, whether your existing plugins and DAWs will work, and how to get started.",
-    "image": "http://localhost:1313/assets/images/backdrops/caracal-sunset.png",
+    "image": "https://caracal-os.org/assets/images/backdrops/caracal-sunset.png",
     "name": "Caracal OS",
     "publisher": {
       "@type": "Organization",
-      "logo": "http://localhost:1313/assets/images/logos/icon-grey.svg",
+      "logo": "https://caracal-os.org/assets/images/logos/icon-grey.svg",
       "name": "Caracal OS",
       "sameAs": [
         "https://github.com/caracal-dev/caracal",
@@ -83,9 +83,9 @@
         "https://bsky.app/profile/caracal-os.org",
         "https://discord.com/channels/1512388646735712306/1512388648295731242"
       ],
-      "url": "http://localhost:1313/"
+      "url": "https://caracal-os.org/"
     },
-    "url": "http://localhost:1313/"
+    "url": "https://caracal-os.org/"
   },
   {
     "@context": "https://schema.org",
@@ -93,13 +93,13 @@
     "itemListElement": [
       {
         "@type": "ListItem",
-        "item": "http://localhost:1313/",
+        "item": "https://caracal-os.org/",
         "name": "Home",
         "position": 1
       },
       {
         "@type": "ListItem",
-        "item": "http://localhost:1313/faq/",
+        "item": "https://caracal-os.org/faq/",
         "name": "Caracal FAQ",
         "position": 2
       }
@@ -330,10 +330,10 @@
 ]
 </script>
 
-    <link rel="stylesheet" href="/css/main.css">
+      <link rel="stylesheet" href="/css/main.min.97c185edecef1ff96f6989c16a12fe0d04aedbdb12fdde8918b6090f66431d58.css" integrity="sha256-l8GF7ezvH/lvaYnBahL&#43;DQSu29sS/d6JGLYJD2ZDHVg=" crossorigin="anonymous">
 
 
-    <script src="/js/main.js" defer></script>
+      <script src="/js/main.min.4fb68ff0879fdebb1babb122d74aa3c0c76d1a7fcacac6e1993455694e6dbbda.js" integrity="sha256-T7aP8Ief3rsbq7Ei10qjwMdtGn/KysbhmTRVaU5tu9o=" crossorigin="anonymous" defer></script>
 
 
 </head>
@@ -425,7 +425,7 @@
 <h2 id="what-about-pipewire-and-jack--whats-the-difference">What about PipeWire and JACK — what&rsquo;s the difference?</h2>
 <p>PipeWire is the main audio system on modern Linux. JACK is an older professional audio protocol for low-latency routing between applications. On Caracal, PipeWire runs JACK compatibility underneath, so applications that expect JACK work without a separate server. Open Ardour, connect your hardware, and record — the routing just works.</p>
 <h2 id="is-there-an-iso-i-can-just-download-and-install">Is there an ISO I can just download and install?</h2>
-<p>Yes. Caracal has early access installer images for AMD / Intel and NVIDIA systems, and you can download the matching ISO from the homepage. Stage images (pre-release) are also available for testing.</p>
+<p>Yes. Caracal has early access installer images for AMD / Intel and NVIDIA systems, and you can download the matching ISO from the homepage. Stage images (pre-release) are also available for testing, along with a beta image with the Gnome desktop.</p>
 <p>If you&rsquo;re already on a compatible Fedora Atomic desktop, the in-place switch path is still fully supported:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo bootc switch ghcr.io/caracal-dev/caracal:latest
 </span></span></code></pre></div><h2 id="can-i-try-it-in-a-virtual-machine-first">Can I try it in a virtual machine first?</h2>
@@ -434,6 +434,7 @@
 <li><strong>Latest release (qcow2):</strong> <a href="https://downloads.caracal-os.org/caracal-latest-amd64.qcow2">caracal-latest-amd64.qcow2</a></li>
 <li><strong>Stage/pre-release (ISO):</strong> <a href="https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso">caracal-stage-latest-amd64.iso</a></li>
 <li><strong>Stage/pre-release (qcow2):</strong> <a href="https://downloads.caracal-os.org/caracal-stage-latest-amd64.qcow2">caracal-stage-latest-amd64.qcow2</a></li>
+<li><strong>Gnome (Beta) (qcow2):</strong> <a href="https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2">caracal-gnome-latest-amd64.qcow2</a></li>
 </ul>
 <p>Alternatively, install Fedora Kinoite in a VM and switch it to Caracal with the same <code>bootc switch</code> command you&rsquo;d use on real hardware.</p>
 <h2 id="which-linux-systems-can-i-switch-from">Which Linux systems can I switch from?</h2>
@@ -471,6 +472,7 @@
 <p>Download the ISO and its matching checksum file from the homepage into the same folder, then run the command for the image you downloaded:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sha256sum -c caracal-latest-amd64.iso-CHECKSUM
 </span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM
 </span></span></code></pre></div><p>If the checksum matches, your ISO download is intact.</p>
 <h2 id="how-do-i-verify-the-caracal-image-with-cosign">How do I verify the Caracal image with Cosign?</h2>
 <p>Published Caracal container images are signed with Cosign to verify the image is genuine and hasn&rsquo;t been tampered with.</p>
