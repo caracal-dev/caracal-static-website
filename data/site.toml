@@ -105,9 +105,16 @@ height = 440
 imagefit = "contain"
 
 [[workflow]]
-title = "Browse with a modern desktop setup"
-caption = "Everyday desktop apps fit naturally into the system, from web browsing to documentation, downloads, and project research."
-image = "/assets/images/screenshots/zen-browser-with-ublue-webpage.png"
+title = "Browse privately with Waterfox"
+caption = "Waterfox is the default browser, tuned with Betterfox and a minimal one-line theme — built-in ad and tracker blocking, private browsing, and sync across your devices."
+image = "/assets/images/screenshots/waterfox-browser-with-ublue-webpage.png"
+width = 1920
+height = 1080
+
+[[workflow]]
+title = "Gnome (Beta): a fresh desktop to try"
+caption = "The upcoming Gnome edition brings Caracal's audio-first setup to the Gnome desktop. Grab the beta ISO or VM image from the downloads below."
+image = "/assets/images/screenshots/caracal-gnome.png"
 width = 1920
 height = 1080
 
