@@ -1,6 +1,6 @@
 quickfacts = [
   "Audio is ready the moment you boot up — low-latency, pre-configured, no tweaking.",
-  "Updates can't break your system — roll back if anything goes wrong",
+  "Updates can’t break your system — roll back if anything goes wrong",
 ]
 
 [social]
@@ -63,12 +63,12 @@ body = "Caracal includes built-in support for Windows VST plugins — most load 
 
 [[features]]
 eyebrow = "A system that stays stable"
-title = "Updates can't break your studio setup."
-body = "Caracal's system files are locked — apps and updates can't quietly corrupt your studio. Every system update is applied as a clean snapshot, and you can boot back into the previous version in seconds."
+title = "Updates can’t break your studio setup."
+body = "Caracal’s system files are locked — apps and updates can’t quietly corrupt your studio. Every system update is applied as a clean snapshot, and you can boot back into the previous version in seconds."
 
 [[workflow]]
 title = "Mix in Ardour without fighting the software"
-caption = "Ardour's mixer handles large sessions cleanly — all your channels, sends, and plugins in one view, without the clutter."
+caption = "Ardour’s mixer handles large sessions cleanly — all your channels, sends, and plugins in one view, without the clutter."
 image = "/assets/images/screenshots/Ardour-Project-Mixer.png"
 width = 2050
 height = 1164
@@ -82,14 +82,14 @@ height = 1080
 
 [[workflow]]
 title = "Use the DAW you already know"
-caption = "If you're coming from REAPER or Bitwig on Windows, they install cleanly and work exactly as you'd expect."
+caption = "If you’re coming from REAPER or Bitwig on Windows, they install cleanly and work exactly as you’d expect."
 image = "/assets/images/screenshots/Reaper-Project.png"
 width = 2050
 height = 1164
 
 [[workflow]]
 title = "Your Windows plugins, running on Linux"
-caption = "Caracal includes built-in tools to run most Windows VST plugins. Your existing library doesn't have to collect dust."
+caption = "Caracal includes built-in tools to run most Windows VST plugins. Your existing library doesn’t have to collect dust."
 image = "/assets/images/screenshots/Arturia-Pigments-in-Bitwig.png"
 width = 1920
 height = 1080
@@ -113,7 +113,7 @@ height = 1080
 
 [[workflow]]
 title = "Gnome (Beta): a fresh desktop to try"
-caption = "The upcoming Gnome edition brings Caracal's audio-first setup to the Gnome desktop. Grab the beta ISO or VM image from the downloads below."
+caption = "The upcoming Gnome edition brings Caracal’s audio-first setup to the Gnome desktop. Grab the beta ISO or VM image from the downloads below."
 image = "/assets/images/screenshots/caracal-gnome.png"
 width = 1920
 height = 1080
@@ -151,7 +151,7 @@ items = ["PipeWire", "JACK compatibility", "QjackCtl", "Helvum", "EasyEffects", 
 [[installsteps]]
 number = "01"
 title = "Switch to Caracal"
-detail = "If you're already on a compatible Fedora Atomic desktop, one command switches you over to Caracal. Alternatively, install a Fedora Atomic image first, then switch."
+detail = "If you’re already on a compatible Fedora Atomic desktop, one command switches you over to Caracal. Alternatively, install a Fedora Atomic image first, then switch."
 command = "rpm-ostree rebase ostree-unverified-registry:ghcr.io/caracal-dev/caracal:latest"
 
 [[installsteps]]

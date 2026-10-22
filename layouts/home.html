@@ -4,8 +4,7 @@
   <div id="top"></div>
 
   <section class="hero">
-    <div class="hero-copy reveal reveal-1">
-      <p class="eyebrow">For producers, beatmakers, composers, and mix engineers</p>
+    <div class="hero-copy">
       <h1>A music production system that works from the moment you boot it.</h1>
       <p class="hero-lede">
         {{ .Description | default site.Params.description }}
@@ -13,9 +12,9 @@
 
       <div class="hero-actions">
         <a class="button button-primary" href="#install">Install Caracal</a>
-        <a class="button button-secondary" href="#workflow">See the workflow</a>
-        <a class="button button-github" href="https://github.com/caracal-dev/caracal" aria-label="Star Caracal on GitHub">
-          <img src="/assets/images/logos/github.png" alt="GitHub logo">
+        <a class="button button-ghost" href="#workflow">See the workflow</a>
+        <a class="button button-link" href="https://github.com/caracal-dev/caracal" aria-label="Star Caracal on GitHub">
+          <img class="button-link-mark" src="/assets/images/logos/github.png" alt="">
           <span>Star on GitHub</span>
         </a>
       </div>
@@ -27,81 +26,65 @@
 
       <ul class="fact-list" aria-label="Key highlights">
         {{ range $siteData.quickfacts }}
-          <li>{{ . }}</li>
+          <li><span class="fact-mark" aria-hidden="true"></span>{{ . }}</li>
         {{ end }}
       </ul>
     </div>
 
-    <div class="hero-stage reveal reveal-2" aria-hidden="true">
-      <div class="hero-backdrop">
-        <picture>
-          <source srcset="/assets/images/backdrops/caracal-sunset.webp" type="image/webp">
-          <img src="/assets/images/backdrops/caracal-sunset.png" alt="Caracal at sunset">
-        </picture>
-      </div>
-      <div class="hero-panel hero-panel-glass">
-        <p class="panel-kicker">Ready on Caracal</p>
-        <h2>Stable system. Professional workflow.</h2>
-        <div class="signal-grid">
-          <span>Ardour</span>
-          <span>Qtractor</span>
-          <span>Installer</span>
-          <span>PipeWire</span>
-          <span>Carla</span>
-          <span>Windows VSTs</span>
-          <span>Synths</span>
-          <span>Effects</span>
-        </div>
-      </div>
-      <div class="hero-panel hero-panel-screen">
-        <img src="/assets/images/screenshots/Reaper-MesaBoogie-Plugin.png" alt="Caracal Software Installer screenshot" loading="lazy" width="1320" height="765">
-      </div>
-    </div>
+    <figure class="hero-figure">
+      <img src="/assets/images/screenshots/Ardour-Project-Mixer.png" alt="Ardour's mixer running on Caracal" width="2050" height="1164">
+      <figcaption>
+        Ardour’s mixer handles large sessions cleanly — all your channels, sends, and plugins in one view, without the clutter.
+      </figcaption>
+    </figure>
   </section>
 
-  <section class="tape">
+  <section class="tape" aria-hidden="true">
     <div class="tape-track">
       <span>Low-latency audio ready on boot</span>
       <span>DAWs, synths, effects, utilities</span>
-      <span>Updates that can't break your setup</span>
+      <span>Updates that can’t break your setup</span>
+      <span>Built on Fedora — stable and secure</span>
+      <span>Low-latency audio ready on boot</span>
+      <span>DAWs, synths, effects, utilities</span>
+      <span>Updates that can’t break your setup</span>
       <span>Built on Fedora — stable and secure</span>
     </div>
   </section>
 
   <section class="section section-features" id="why">
     <div class="section-heading">
-      <p class="eyebrow">Why Caracal</p>
       <h2>Linux audio that actually works, without a week of configuration.</h2>
-      <p>
-        Caracal is built so your audio interface, plugins, and DAW are ready on day one — and stays reliable over time.
-      </p>
     </div>
 
-    <div class="feature-grid">
+    <dl class="spec-sheet">
       {{ range $siteData.features }}
-        <article class="feature-card reveal reveal-3">
-          <p class="card-eyebrow">{{ .eyebrow }}</p>
-          <h3>{{ .title }}</h3>
-          <p>{{ .body }}</p>
-        </article>
+        <div class="spec-row">
+          <dt class="spec-col">{{ .eyebrow }}</dt>
+          <dd class="spec-main">
+            <h3>{{ .title }}</h3>
+            <p>{{ .body }}</p>
+          </dd>
+        </div>
       {{ end }}
-    </div>
+    </dl>
   </section>
 
-  <section class="section section-workflow" id="workflow">
+  <section class="section section-tour" id="workflow">
     <div class="section-heading">
-      <p class="eyebrow">Workflow</p>
       <h2>From a blank session to a finished mix, without leaving Linux.</h2>
       <p>
         Caracal covers the whole workflow — tracking, mixing, and the Windows VST plugins you already own.
       </p>
     </div>
 
-    <div class="workflow-grid">
+    <div class="tour-grid">
       {{ range $item := $siteData.workflow }}
-        <figure class="shot-card reveal reveal-4">
-          <img{{ with $item.imagefit }} class="image-fit-{{ . }}"{{ end }} src="{{ $item.image }}" alt="{{ $item.title }}" loading="lazy" width="{{ $item.width }}" height="{{ $item.height }}">
-          <figcaption>
+        <figure class="tour-card">
+          <div class="tour-frame">
+            <img{{ with $item.imagefit }} class="image-fit-{{ . }}"{{ end }} src="{{ $item.image }}" alt="{{ $item.title }}" loading="lazy" width="{{ $item.width }}" height="{{ $item.height }}">
+          </div>
+          <figcaption class="tour-caption">
             <h3>{{ $item.title }}</h3>
             <p>{{ $item.caption }}</p>
             {{ with $item.linkurl }}
@@ -115,7 +98,6 @@
 
   <section class="section section-catalog" id="catalog">
     <div class="section-heading">
-      <p class="eyebrow">What's included</p>
       <h2>A lean production base out of the box, with a much larger catalog ready to install.</h2>
       <p>
         Caracal keeps the base image focused: the audio system, core DAWs, compatibility tools, and a practical plugin set are ready immediately. The larger catalog is delivered through the software installer so you can add what you use.
@@ -123,25 +105,26 @@
     </div>
 
     <div class="catalog-layout">
-      <aside class="catalog-callout reveal reveal-2">
-        <p class="card-eyebrow">Software installer</p>
-        <h3>Add more software without hunting the internet for it.</h3>
-        <p>
-          The Caracal Software Installer gives you a curated catalog of DAWs, instruments, effects, and utilities — with a desktop GUI, queueing, and installed-state detection so you can set up multiple tools in one pass. <a href="https://github.com/caracal-dev/caracal-software-installer/wiki" class="caption-link">See the full catalog list on our wiki.</a>
-        </p>
+      <figure class="catalog-figure">
         <img src="/assets/images/screenshots/caracal-installer.png" alt="Caracal Software Installer catalog" loading="lazy" width="1920" height="1080">
-      </aside>
+        <figcaption class="tour-caption">
+          <h3>Add more software without hunting the internet for it.</h3>
+          <p>
+            The Caracal Software Installer gives you a curated catalog of DAWs, instruments, effects, and utilities — with a desktop GUI, queueing, and installed-state detection so you can set up multiple tools in one pass. <a href="https://github.com/caracal-dev/caracal-software-installer/wiki" class="caption-link">See the full catalog list on our wiki.</a>
+          </p>
+        </figcaption>
+      </figure>
 
-      <div class="stack-grid">
+      <div class="stack-list">
         {{ range $siteData.stackgroups }}
-          <article class="stack-card reveal reveal-3">
-            <h3>{{ .title }}</h3>
-            <ul>
+          <section class="stack-group">
+            <h3 class="stack-group-title">{{ .title }}</h3>
+            <ul class="stack-group-list">
               {{ range .items }}
                 <li>{{ . }}</li>
               {{ end }}
             </ul>
-          </article>
+          </section>
         {{ end }}
       </div>
     </div>
@@ -149,16 +132,14 @@
 
   <section class="section section-install" id="install">
     <div class="section-heading">
-      <p class="eyebrow">Get started — early access</p>
       <h2>Download the ISO, or switch from an existing Fedora Atomic desktop.</h2>
       <p>
-        Choose the ISO that matches your graphics hardware. If you're already on a compatible Fedora Atomic desktop, switch in place with the three-step path below.
+        Choose the ISO that matches your graphics hardware. If you’re already on a compatible Fedora Atomic desktop, switch in place with the three-step path below.
       </p>
     </div>
 
-    <article class="download-selector reveal reveal-3" data-download-selector>
+    <article class="download-selector" data-download-selector>
       <div class="download-selector-copy">
-        <p class="card-eyebrow">Choose your image</p>
         <h3>Pick the installer and format that fits your workflow.</h3>
         <p>
           Pick your format and channel: installer ISOs for real hardware, or pre-built VM images for testing. Stage images include pre-release changes.
@@ -228,52 +209,52 @@
         <div class="download-output">
           <p class="download-target" data-download-title-output>{{ $downloads.amdintel_title }}</p>
           <p class="download-status" data-download-description-output>{{ $downloads.amdintel_description }}</p>
-          <a class="button button-primary" data-download-link href="{{ $downloads.amdintel_url }}">Download AMD / Intel ISO</a>
-          <a class="download-checksum-link" data-download-checksum-link href="{{ $downloads.amdintel_checksum_url }}">Download checksum file</a>
+          <div class="download-output-row">
+            <a class="button button-primary" data-download-link href="{{ $downloads.amdintel_url }}">Download AMD / Intel ISO</a>
+            <a class="download-checksum-link" data-download-checksum-link href="{{ $downloads.amdintel_checksum_url }}">Download checksum</a>
+          </div>
           <p class="download-unavailable is-hidden" data-download-unavailable>This image is not currently available.</p>
-          <p class="download-note">If you're already on Fedora Atomic, you can skip the ISO and switch directly.</p>
+          <p class="download-note">If you’re already on Fedora Atomic, you can skip the ISO and switch directly.</p>
         </div>
       </div>
     </article>
 
     <p class="install-path-note">Already on Fedora Atomic? Switch in place:</p>
 
-    <div class="step-grid">
+    <ol class="step-grid">
       {{ range $siteData.installsteps }}
-        <article class="step-card reveal reveal-4">
+        <li class="step-card">
           <span class="step-number">{{ .number }}</span>
           <h3>{{ .title }}</h3>
           <p>{{ .detail }}</p>
           <code>{{ .command }}</code>
-        </article>
+        </li>
       {{ end }}
-    </div>
+    </ol>
 
-    <article class="setup-wizard-callout reveal reveal-3" aria-labelledby="setup-wizard-title">
-      <div class="setup-wizard-copy">
-        <p class="card-eyebrow">What You’ll See</p>
+    <figure class="setup-wizard-callout" aria-labelledby="setup-wizard-title">
+      <figcaption class="setup-wizard-copy">
         <h3 id="setup-wizard-title">Our custom setup wizard.</h3>
         <p>
-          On first login, Caracal's setup wizard offers to update your username and password, then auto-configures audio settings and points you to the software installer.
+          On first login, Caracal’s setup wizard offers to update your username and password, then auto-configures audio settings and points you to the software installer.
         </p>
         <p>
           It replaces the usual round of driver installers, permission dialogs, and utility apps.
         </p>
-      </div>
-      <figure class="setup-wizard-shot">
+      </figcaption>
+      <div class="setup-wizard-shot">
         <img src="/assets/images/screenshots/screenshot-caracal-setup-ui.png" alt="Caracal first-run setup wizard window" loading="lazy" width="1920" height="1080">
-      </figure>
-    </article>
+      </div>
+    </figure>
 
-    <div class="verification-card reveal reveal-2">
-      <p class="card-eyebrow">Verification</p>
+    <div class="verification-block">
       <h3>Verify the ISO before you install it.</h3>
       <p>Download the ISO and the matching checksum into the same folder, then run the command for your image.</p>
-      <code>sha256sum -c caracal-latest-amd64.iso-CHECKSUM</code>
-      <code>sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM</code>
-      <code>sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM</code>
-      <p>If switching with `rpm-ostree rebase` instead of using the ISO, verify the container image with Cosign.</p>
-      <code>cosign verify --key cosign.pub ghcr.io/caracal-dev/caracal:latest</code>
+      <pre class="code-block"><code>sha256sum -c caracal-latest-amd64.iso-CHECKSUM
+sha256sum -c caracal-nvidia-latest-amd64.iso-CHECKSUM
+sha256sum -c caracal-gnome-latest-amd64.iso-CHECKSUM</code></pre>
+      <p>If switching with <code>rpm-ostree rebase</code> instead of using the ISO, verify the container image with Cosign.</p>
+      <pre class="code-block"><code>cosign verify --key cosign.pub ghcr.io/caracal-dev/caracal:latest</code></pre>
     </div>
   </section>
 {{ end }}

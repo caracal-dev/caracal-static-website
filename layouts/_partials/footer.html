@@ -1,35 +1,43 @@
 {{ $social := site.Data.site.social }}
 <footer class="site-footer">
-  <div>
+  <p class="foot-stmt__line">
     {{- if .IsHome }}
-      <p>Caracal OS blends an immutable desktop base with a workflow that actually respects music production.</p>
+      Caracal OS blends an immutable desktop base with a workflow that actually respects music production.
     {{- else if eq .RelPermalink "/faq/" }}
-      <p>The FAQ covers the common setup questions. Use the wiki when you need compatibility notes for specific DAWs, plugins, or hardware.</p>
+      The FAQ covers the common setup questions. Use the wiki when you need compatibility notes for specific DAWs, plugins, or hardware.
     {{- else }}
-      <p>The website serves a local snapshot so this page still works even if the cloned wiki folder is removed.</p>
+      The website serves a local snapshot so this page still works even if the cloned wiki folder is removed.
     {{- end }}
-    <p class="contact-note">
-      Marketing enquiries:
-      <span
-        class="encoded-contact"
-        data-contact-user="team"
-        data-contact-domain="caracal-os"
-        data-contact-tld="org">enable JavaScript to reveal the address</span>.
-      Issues and support should go through
-      <a href="https://github.com/caracal-dev/caracal/issues">GitHub issues</a>.
-    </p>
-    <div class="footer-social-links" aria-label="Social links">
-      <a rel="me" href="{{ $social.mastodon_url }}">Mastodon</a>
-      <a href="{{ $social.bluesky_url }}">Bluesky</a>
-      <a href="{{ $social.discord_url }}">Discord</a>
-      <a href="{{ $social.github_url }}">GitHub</a>
+  </p>
+  <p class="contact-note">
+    Marketing enquiries:
+    <span
+      class="encoded-contact"
+      data-contact-user="team"
+      data-contact-domain="caracal-os"
+      data-contact-tld="org">enable JavaScript to reveal the address</span>.
+    Issues and support should go through
+    <a href="https://github.com/caracal-dev/caracal/issues">GitHub issues</a>.
+  </p>
+  <div class="foot-stmt__meta">
+    <div class="foot-stmt__brand">
+      <img src="/assets/images/logos/icon-grey-with-text.svg" alt="Caracal OS">
+      <span class="foot-stmt__legal">© {{ now.Year }} Caracal OS</span>
+    </div>
+    <div class="foot-stmt__side">
+      <div class="footer-social-links" aria-label="Social links">
+        <a rel="me" href="{{ $social.mastodon_url }}">Mastodon</a>
+        <a href="{{ $social.bluesky_url }}">Bluesky</a>
+        <a href="{{ $social.discord_url }}">Discord</a>
+        <a href="{{ $social.github_url }}">GitHub</a>
+      </div>
+      {{- if .IsHome }}
+        <a class="foot-stmt__nav" href="#top">Back to top ↑</a>
+      {{- else if eq .RelPermalink "/faq/" }}
+        <a class="foot-stmt__nav" href="/wiki/">Open wiki →</a>
+      {{- else }}
+        <a class="foot-stmt__nav" href="/faq/">Read FAQ →</a>
+      {{- end }}
     </div>
   </div>
-  {{- if .IsHome }}
-    <a href="#top">Back to top</a>
-  {{- else if eq .RelPermalink "/faq/" }}
-    <a href="/wiki/">Open wiki</a>
-  {{- else }}
-    <a href="/faq/">Read FAQ</a>
-  {{- end }}
 </footer>
