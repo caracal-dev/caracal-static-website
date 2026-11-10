@@ -85,14 +85,7 @@ sudo bootc switch ghcr.io/caracal-dev/caracal:latest
 
 ## Can I try it in a virtual machine first?
 
-Yes. Pre-built VM images save you the setup:
-
-- **Latest release (qcow2):** [caracal-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-latest-amd64.qcow2)
-- **Stage/pre-release (ISO):** [caracal-stage-latest-amd64.iso](https://downloads.caracal-os.org/caracal-stage-latest-amd64.iso)
-- **Stage/pre-release (qcow2):** [caracal-stage-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-stage-latest-amd64.qcow2)
-- **Gnome (Beta) (qcow2):** [caracal-gnome-latest-amd64.qcow2](https://downloads.caracal-os.org/caracal-gnome-latest-amd64.qcow2)
-
-Alternatively, install Fedora Kinoite in a VM and switch it to Caracal with the same `bootc switch` command you'd use on real hardware.
+Yes. Install Fedora Kinoite in a VM and switch it to Caracal with the same `bootc switch` command you'd use on real hardware.
 
 ## Which Linux systems can I switch from?
 
